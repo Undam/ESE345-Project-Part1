@@ -1,0 +1,1 @@
+-w -d C:/Users/luke/Desktop/Working/Submission/Project_Files/part1_cell/alu/compile -s C:/Users/luke/Desktop/Working/Submission/Project_Files/part1_cell/library.cfg -j C:/Users/luke/Desktop/Working/Submission/Project_Files/part1_cell/alu/projlib.cfg -work alu -O3 -e 100 -work alu -2008 C:/Users/luke/Desktop/Working/Submission/Project_Files/part1_cell/alu/src/alu_tb.vhd 

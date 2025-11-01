@@ -1,0 +1,36 @@
+Active-HDL 15.0.261.9132 2025-10-31 22:23:45
+
+Elaboration top modules:
+Architecture                  testbench(ALU_TestBench)
+
+
+------------------------------------------------------------------------------------------------
+Entity        | Architecture | Library | Info | Compiler Version          | Compilation Options
+------------------------------------------------------------------------------------------------
+ALU_TestBench | testbench    | alu     |      | 15.0.261.9132 (Windows64) | -O3 -2008
+alu           | rtl          | alu     |      | 15.0.261.9132 (Windows64) | -O3 -2008
+------------------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------------------------
+VHDL Package                 | Library | Info | Compiler Version          | Compilation Options
+------------------------------------------------------------------------------------------------
+standard                     | std     |      |                           | <unavailable>
+TEXTIO                       | std     |      | 15.0.261.9132 (Windows64) |  -2019
+std_logic_1164               | ieee    |      | 15.0.261.9132 (Windows64) |  -2008
+NUMERIC_STD                  | ieee    |      | 15.0.261.9132 (Windows64) |  -2008
+std_logic_textio             | ieee    |      | 15.0.261.9132 (Windows64) | <unavailable>
+------------------------------------------------------------------------------------------------
+
+------------------------------------------------------------------------------------------------
+Library                      | Comment
+------------------------------------------------------------------------------------------------
+alu                          | None
+ieee                         | Standard IEEE packages library
+std                          | Standard VHDL library
+------------------------------------------------------------------------------------------------
+
+
+Simulation Options: asim -O5 +access +r +m+alu_testbench alu_testbench testbench
+
+
+The performance of simulation is reduced. Version Student Edition

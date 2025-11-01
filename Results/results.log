@@ -1,0 +1,129 @@
+asim -O5 +access +r +m+alu_testbench alu_testbench testbench
+# ELBREAD: Elaboration process.
+# ELBREAD: Elaboration time 0.0 [s].
+# VSIM: Stack memory: 32MB
+# VSIM: Retval memory: 32MB
+# 
+# KERNEL: Main thread initiated.
+# KERNEL: Kernel process initialization phase.
+# ELAB2: Elaboration final pass...
+# ELAB2: Create instances ...
+# KERNEL: Time resolution set to 1ps.
+# ELAB2: Create instances complete.
+# SLP: Started
+# SLP: Elaboration phase ...
+# SLP: Elaboration phase ... skipped, nothing to simulate in SLP mode : 0.0 [s]
+# SLP: Finished : 0.0 [s]
+# ELAB2: Elaboration final pass complete - time: 0.0 [s].
+# KERNEL: Warning: You are using the Active-HDL Student Edition. The performance of simulation is running at a reduced rate.
+# KERNEL: Warning: Contact Aldec for available upgrade options - sales@aldec.com.
+# KERNEL: Kernel process initialization done.
+# Allocation: Simulator allocated 5654 kB (elbread=427 elab2=5087 kernel=140 sdf=0)
+# KERNEL: ASDB file was created in location C:\Users\luke\Desktop\Working\Submission\Project_Files\part1_cell\alu\src\wave.asdb
+#  22:23, Friday, October 31, 2025
+#  Simulation has been initialized
+# Waveform file 'untitled.awc' connected to 'C:/Users/luke/Desktop/Working/Submission/Project_Files/part1_cell/alu/src/wave.asdb'.
+run
+# EXECUTION:: NOTE   : --- Starting Part 1 ALU Testbench ---
+# EXECUTION:: Time: 0 ps,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# EXECUTION:: NOTE   : --- Running test: LI (Index 2) ---
+# EXECUTION:: Time: 10 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 04000AA
+# KERNEL:   Result (rd): FFFFFFFFFFFFFFFFFFFF0005FFFFFFFF
+# EXECUTION:: NOTE   : --- Running test: SIMALwS (000) ---
+# EXECUTION:: Time: 21 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1000000
+# KERNEL:   Result (rd): 000022230000555F8000000000001110
+# EXECUTION:: NOTE   : --- Running test: SIMAHwS (001) ---
+# EXECUTION:: Time: 32 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1100000
+# KERNEL:   Result (rd): 000000010000000A87777000FFFFFFFF
+# EXECUTION:: NOTE   : --- Running test: SIMSLwS (010) ---
+# EXECUTION:: Time: 43 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1200000
+# KERNEL:   Result (rd): FFFFDDDFFFFFAAB580000000FFFFEEEE
+# EXECUTION:: NOTE   : --- Running test: SIMSHwS (011) ---
+# EXECUTION:: Time: 54 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1300000
+# KERNEL:   Result (rd): 000000010000000A80000000FFFFFFFF
+# EXECUTION:: NOTE   : --- Running test: SLIMALwS (100) ---
+# EXECUTION:: Time: 65 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1400000
+# KERNEL:   Result (rd): 000000015555555F8000000111111110
+# EXECUTION:: NOTE   : --- Running test: SLIMAHwS (101) ---
+# EXECUTION:: Time: 76 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1500000
+# KERNEL:   Result (rd): 000000012222222C877777786FFFFFFF
+# EXECUTION:: NOTE   : --- Running test: SLIMSLwS (110) ---
+# EXECUTION:: Time: 87 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1600000
+# KERNEL:   Result (rd): 00000000AAAAAAB580000000EEEEEEEE
+# EXECUTION:: NOTE   : --- Running test: SLIMSHwS (111) ---
+# EXECUTION:: Time: 98 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1700000
+# KERNEL:   Result (rd): 00000000DDDDDDE8F88888898FFFFFFF
+# EXECUTION:: NOTE   : --- Running test: NOP (0000) ---
+# EXECUTION:: Time: 109 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1800000
+# KERNEL:   Result (rd): 00000000000000000000000000000000
+# EXECUTION:: NOTE   : --- Running test: SHRIHI (R3) ---
+# EXECUTION:: Time: 120 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 180A400
+# KERNEL:   Result (rd): 0055002A0055002A0055002A0055002A
+# EXECUTION:: NOTE   : --- Running test: AU (0010) ---
+# EXECUTION:: Time: 131 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1810000
+# KERNEL:   Result (rd): 000000030000000FF000000000000000
+# EXECUTION:: NOTE   : --- Running test: CNT1H (0011) ---
+# EXECUTION:: Time: 142 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1818000
+# KERNEL:   Result (rd): 00100001000100000010001000000002
+# EXECUTION:: NOTE   : --- Running test: AHS (0100) ---
+# EXECUTION:: Time: 153 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1820000
+# KERNEL:   Result (rd): 7FFF0002800100017FFF000080010004
+# EXECUTION:: NOTE   : --- Running test: OR (0101) ---
+# EXECUTION:: Time: 164 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1828000
+# KERNEL:   Result (rd): FFFFFFFFFFFFFFFFFFFFFFFFFFFFFFFF
+# EXECUTION:: NOTE   : --- Running test: BCW (0110) ---
+# EXECUTION:: Time: 175 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1830000
+# KERNEL:   Result (rd): 12345678123456781234567812345678
+# EXECUTION:: NOTE   : --- Running test: MAXWS (0111) ---
+# EXECUTION:: Time: 186 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1838000
+# KERNEL:   Result (rd): 000000020000000A7000000000000001
+# EXECUTION:: NOTE   : --- Running test: MINWS (1000) ---
+# EXECUTION:: Time: 197 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 18C0000
+# KERNEL:   Result (rd): 000000010000000580000000FFFFFFFF
+# EXECUTION:: NOTE   : --- Running test: MLHU (1001) ---
+# EXECUTION:: Time: 208 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1848000
+# KERNEL:   Result (rd): 0000000200000032000000000000FFFF
+# EXECUTION:: NOTE   : --- Running test: MLHCU (R3) ---
+# EXECUTION:: Time: 219 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1851800
+# KERNEL:   Result (rd): 000000060000003C000000000005FFFA
+# EXECUTION:: NOTE   : --- Running test: AND (1011) ---
+# EXECUTION:: Time: 230 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1858000
+# KERNEL:   Result (rd): 00000000000000000000000000000000
+# EXECUTION:: NOTE   : --- Running test: CLZW (1100) ---
+# EXECUTION:: Time: 241 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1860000
+# KERNEL:   Result (rd): 000000100000001F0000000000000000
+# EXECUTION:: NOTE   : --- Running test: ROTW (R3) ---
+# EXECUTION:: Time: 252 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1868000
+# KERNEL:   Result (rd): 1000000040000000C000000040000002
+# EXECUTION:: NOTE   : --- Running test: SFWU (1110) ---
+# EXECUTION:: Time: 263 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1870000
+# KERNEL:   Result (rd): 00000001FFFFFFFBF000000000000002
+# EXECUTION:: NOTE   : --- Running test: SFHS (1111) ---
+# EXECUTION:: Time: 274 ns,  Iteration: 0,  Instance: /ALU_TestBench,  Process: stimulus_proc.
+# KERNEL:   OpCode: 1878000
+# KERNEL:   Result (rd): 000000010000FFFB7FFF000000010002
+# KERNEL: Simulation has finished. There are no more test vectors to simulate.

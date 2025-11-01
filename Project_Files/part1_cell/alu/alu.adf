@@ -1,0 +1,54 @@
+[Project]
+Current Flow=Generic
+VCS=0
+version=4
+Current Config=compile
+[Configurations]
+compile=alu
+[Library]
+alu=.\alu\alu.lib
+[$LibMap$]
+alu=.
+Active_lib=
+[Settings]
+FLOW_TYPE=HDL
+LANGUAGE=VHDL
+REFRESH_FLOW=1
+FLOWTOOLS=NONE
+FAMILY=
+fileopenfolder=C:\Users\luke\Desktop\Working\Rewrite\Cell\cell_sony\src
+FUNC_LIB=alu
+POST_LIB=alu_post_synthesis
+TIM_LIB=alu_timing
+SYNTH_STATUS=none
+IMPL_STATUS=none
+PHYSSYNTH_STATUS=none
+[Files]
+/alu.vhd=-1
+/alu_tb.vhd=-1
+/final.asdb=-1
+/final.awc=-1
+[Files.Data]
+.\src\alu.vhd=VHDL Source Code
+.\src\alu_tb.vhd=VHDL Source Code
+.\src\final.asdb=Accelerated Waveform File
+.\src\final.awc=Accelerated Waveform Configuration
+[HierarchyViewer]
+HierarchyInformation=alu|rtl|0 alu_testbench|testbench|0
+ShowHide=ShowTopLevel
+Selected=
+[LocalVhdlSets]
+NetlistCompilation=1
+EnableVHDL93Key=0
+EnableVHDL2002Key=0
+EnableVHDL2008Key=1
+EnableVHDL2019Key=0
+DisableVHDL87Key=0
+Syntax RelaxLRM=0
+MaxErrorsKey=100
+CompileWithDebug=0
+OptimizationLevel=3
+DisableRangeChecks=0
+ProtectLevel=0
+IncrementalCompilation=0
+AdditionalOptions=
